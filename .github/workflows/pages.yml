@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
+      # deploy-pages reads the artifact of this run through the Actions API
+      actions: read
       contents: read
       pages: write
       id-token: write
